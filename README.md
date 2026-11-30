@@ -25,7 +25,7 @@
 <div align="center">
 
 ```console
-┌──(nullwraith㉿phantom)-[~]
+┌──(nullwraith㉿larper)-[~]
 └─$ whoami
   Nullwraith — full stack dev, bot builder, security enthusiast
 
