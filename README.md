@@ -29,7 +29,7 @@
 └─$ whoami
   Nullwraith — full stack dev, bot builder, security enthusiast
 
-┌──(nullwraith㉿phantom)-[~]
+┌──(nullwraith㉿larper)-[~]
 └─$ cat status.txt
   [ OK ] shipping web apps          [ OK ] automating the boring stuff
   [ OK ] breaking things (safely)   [ OK ] reporting responsibly
