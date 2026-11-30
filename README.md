@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=300&section=header&text=Nullwraith&fontSize=88&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Bots%20%E2%80%A2%20Cybersecurity&descSize=20&descAlignY=60&animation=twinkling" width="100%" alt="Banner" />
 
 <!-- Typing -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF79C6&center=true&vCenter=true&width=760&height=60&lines=Kon'nichiwa%2C+World!+(%E2%97%95%E2%80%BF%E2%97%95);I'm+Nullwraith+%E2%80%94+Cyber+Phantom;Full+Stack+%E2%80%A2+Bots+%E2%80%A2+Cybersecurity;Cute+on+the+outside%2C+chaotic+in+production" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF79C6&center=true&vCenter=true&width=760&height=60&lines=Kon'nichiwa%2C+World!+(%E2%97%95%E2%80%BF%E2%97%95);I'm+Nullwraith+%E2%80%94+Pentest;Full+Stack+%E2%80%A2+Bots+%E2%80%A2+Cybersecurity;+chaotic+in+production" alt="Typing SVG" />
 
 <br/>
 
