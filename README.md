@@ -48,7 +48,6 @@
 const nullwraith = {
   alias:     "Nullwraith",
   roles:     ["Red Team Operator", "Full Stack Developer", "Bot Builder"],
-  mood:      "cute on the outside, chaotic in production",
   focus:     ["adversary emulation", "Active Directory", "web & API", "exploit dev"],
   building:  ["web apps", "Discord/Telegram bots", "offensive & defensive tooling"],
   hobbies:   ["CTFs", "bug hunting", "lab building", "purple teaming"],
