@@ -1,16 +1,21 @@
 <div align="center">
 
 <!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0208,45:7a0019,100:ff1744&height=300&section=header&text=Nullwraith&fontSize=88&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Bots%20%E2%80%A2%20Cybersecurity&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0208,40:7a0019,100:ff1744&height=320&section=header&text=Nullwraith&fontSize=90&fontColor=ffffff&fontAlignY=36&desc=Red%20Team%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20Bots&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="Banner" />
 
 <!-- Typing -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF1744&center=true&vCenter=true&width=760&height=60&lines=Kon'nichiwa%2C+World!+(%E2%97%95%E2%80%BF%E2%97%95);I'm+Nullwraith+%E2%80%94+Pentest;Full+Stack+%E2%80%A2+Bots+%E2%80%A2+Cybersecurity;chaotic+in+production" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF1744&center=true&vCenter=true&width=760&height=60&lines=Kon'nichiwa%2C+World!+(%E2%97%95%E2%80%BF%E2%97%95);Red+Team+Operator+%E2%80%94+Adversary+Emulation;Full+Stack+%E2%80%A2+Bots+%E2%80%A2+Cybersecurity;chaotic+in+production" alt="Typing SVG" />
 
 <br/>
 
+<!-- Classified strip -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=ff1744&height=34&section=header&text=%E2%97%86%20CLASSIFIED%20%2F%2F%20RED%20TEAM%20OPERATOR%20%E2%97%86&fontSize=15&fontColor=0d0208&fontAlignY=58" width="70%" alt="Classified" />
+
+<br/><br/>
+
 <!-- Badges -->
-<img src="https://img.shields.io/badge/Focus-Full_Stack_%26_Bots-ff1744?style=for-the-badge&labelColor=0d0208" />
-<img src="https://img.shields.io/badge/Mode-Cybersecurity-b00020?style=for-the-badge&labelColor=0d0208" />
+<img src="https://img.shields.io/badge/Role-Red_Team_Operator-ff1744?style=for-the-badge&labelColor=0d0208" />
+<img src="https://img.shields.io/badge/Focus-AD_%C2%B7_Web_%C2%B7_Exploit_Dev-b00020?style=for-the-badge&labelColor=0d0208" />
 <img src="https://img.shields.io/badge/Status-Online-ff5252?style=for-the-badge&labelColor=0d0208" />
 <br/>
 <img src="https://komarev.com/ghpvc/?username=nullwraith-dev&label=Profile+Views&color=ff1744&style=for-the-badge&labelColor=0d0208" alt="Profile Views" />
@@ -27,12 +32,12 @@
 ```console
 ┌──(nullwraith㉿larper)-[~]
 └─$ whoami
-  Nullwraith — full stack dev, bot builder, security enthusiast
+  Nullwraith — red team operator, full stack dev, bot builder
 
 ┌──(nullwraith㉿larper)-[~]
-└─$ cat status.txt
-  [ OK ] shipping web apps          [ OK ] automating the boring stuff
-  [ OK ] breaking things (safely)   [ OK ] reporting responsibly
+└─$ cat scope.txt
+  [ OK ] adversary emulation        [ OK ] attack path analysis
+  [ OK ] authorized targets only    [ OK ] reports with remediation
   [ .. ] caffeine level: critical   [ .. ] sleep: not found (404)
 ```
 
@@ -40,18 +45,18 @@
 
 <br/>
 
-<!-- ============ ABOUT ============ -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=60&section=header&text=About%20Me&fontSize=26&fontColor=ff1744&fontAlignY=55" width="100%" alt="About Me" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=64&section=header&text=00%20%2F%2F%20Operator%20Profile&fontSize=26&fontColor=ff1744&fontAlignY=55" width="100%" alt="Operator Profile" />
 
 <br/>
 
 ```ts
 const nullwraith = {
   alias:     "Nullwraith",
-  roles:     ["Full Stack Developer", "Bot Builder", "Security Enthusiast"],
+  roles:     ["Red Team Operator", "Full Stack Developer", "Bot Builder"],
   mood:      "cute on the outside, chaotic in production",
-  building:  ["web apps", "Discord/Telegram bots", "security tools"],
-  hobbies:   ["breaking things safely", "bug hunting", "hardening systems"],
+  focus:     ["adversary emulation", "Active Directory", "web & API", "exploit dev"],
+  building:  ["web apps", "Discord/Telegram bots", "offensive & defensive tooling"],
+  hobbies:   ["CTFs", "bug hunting", "lab building", "purple teaming"],
   learning:  ["Rust", "Go", "binary exploitation", "malware analysis"],
   ethics:    "authorized targets only, responsible disclosure always",
   motto:     "ganbatte!",
@@ -65,7 +70,13 @@ const nullwraith = {
 <tr>
 <td width="33%" valign="top">
 
-### 🩸 Full Stack
+### 🩸 Red Team
+Adversary emulation, Active Directory attack paths, web and infrastructure pentests, clear reports and purple team handoffs. Always inside scope.
+
+</td>
+<td width="33%" valign="top">
+
+### 🕸️ Full Stack
 From database to pixel: REST and GraphQL APIs, dashboards, auth systems, real-time features and clean, fast interfaces.
 
 </td>
@@ -73,12 +84,6 @@ From database to pixel: REST and GraphQL APIs, dashboards, auth systems, real-ti
 
 ### 🤖 Bots & Automation
 Discord and Telegram bots, scrapers, schedulers, webhooks and anything that gives humans their time back.
-
-</td>
-<td width="33%" valign="top">
-
-### 🛡️ Cybersecurity
-Bug hunting, CTFs, pentest labs and system hardening. Ethical, authorized and always documented.
 
 </td>
 </tr>
@@ -90,8 +95,272 @@ Bug hunting, CTFs, pentest labs and system hardening. Ethical, authorized and al
 
 <br/>
 
-<!-- ============ ARSENAL ============ -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=60&section=header&text=Arsenal&fontSize=26&fontColor=ff5252&fontAlignY=55" width="100%" alt="Arsenal" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=64&section=header&text=01%20%2F%2F%20Operation%20Flow&fontSize=26&fontColor=ff5252&fontAlignY=55" width="100%" alt="Operation Flow" />
+
+<br/>
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a0b0f','primaryTextColor':'#f5d5d8','primaryBorderColor':'#ff1744','lineColor':'#ff5252','fontFamily':'Fira Code, monospace'}}}%%
+flowchart LR
+    A[Recon] --> B[Initial Access] --> C[Execution] --> D[Persistence] --> E[Priv Esc] --> F[Lateral Movement] --> G[Objectives] --> H[Report & Fix]
+    classDef step fill:#1a0b0f,stroke:#ff1744,color:#f5d5d8,stroke-width:2px
+    classDef final fill:#ff1744,stroke:#ff1744,color:#0d0208,stroke-width:2px
+    class A,B,C,D,E,F,G step
+    class H final
+```
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=64&section=header&text=02%20%2F%2F%20Red%20Team%20Arsenal&fontSize=26&fontColor=ff1744&fontAlignY=55" width="100%" alt="Red Team Arsenal" />
+
+<p align="center"><sub>organized by MITRE ATT&amp;CK tactic · every tool used only on authorized targets</sub></p>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/TA0043-Recon_%26_OSINT-ff5252?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/Nmap-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Masscan-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/RustScan-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Amass-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Subfinder-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/httpx-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/dnsx-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/theHarvester-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Recon--ng-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/SpiderFoot-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Maltego-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Shodan-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Censys-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Sherlock-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Google_Dorks-ff5252?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/TA0042_%2B_TA0001-Resource_Dev_%26_Initial_Access-e53935?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/Gophish-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/Evilginx-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/Social--Engineer_Toolkit-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/Terraform-e53935?style=flat-square&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ansible-e53935?style=flat-square&logo=ansible&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-e53935?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-e53935?style=flat-square&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-e53935?style=flat-square&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/Phishing_Simulation-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/Pretexting-e53935?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/TA0002_%2B_TA0011-Execution_%26_C2-ff1744?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/Cobalt_Strike-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/Sliver-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/Havoc-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/Mythic-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/Metasploit-ff1744?style=flat-square&logo=metasploit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Empire-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/Brute_Ratel-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/PoshC2-ff1744?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/TA0004_%2B_TA0005-Privilege_Escalation_%26_Evasion-d50032?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/LinPEAS-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/WinPEAS-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/PowerUp-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/BeRoot-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/GTFOBins-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/LOLBAS-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/Sysinternals-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/Process_Monitor-d50032?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/TA0006-Credential_Access-c62828?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/Mimikatz-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/Rubeus-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/Impacket-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/Responder-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hashcat-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/John_the_Ripper-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hydra-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/NetExec-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/Kerbrute-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/LaZagne-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/CeWL-c62828?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/TA0007-Active_Directory-ff6e40?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/BloodHound-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/SharpHound-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/PowerView-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/Certipy-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/Certify-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/PingCastle-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/AD_Explorer-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/ldapdomaindump-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/enum4linux--ng-ff6e40?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/TA0008-Lateral_Movement_%26_Pivoting-b71c1c?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/Evil--WinRM-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/PsExec-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/smbclient-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/Chisel-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/Ligolo--ng-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/Proxychains-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/sshuttle-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/socat-b71c1c?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/WEB-Web_%26_API-ff1744?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/Burp_Suite-ff1744?style=flat-square&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP_ZAP-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/Caido-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/ffuf-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/feroxbuster-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/Gobuster-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/Nuclei-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/SQLmap-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/Nikto-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/wfuzz-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/jwt__tool-ff1744?style=flat-square" />
+  <img src="https://img.shields.io/badge/Postman-ff1744?style=flat-square&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arjun-ff1744?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/NET-Network,_Wireless_%26_Hardware-ff5252?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/Wireshark-ff5252?style=flat-square&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/tcpdump-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Bettercap-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Aircrack--ng-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Kismet-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Wifite-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Flipper_Zero-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Proxmark3-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/WiFi_Pineapple-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/HackRF-ff5252?style=flat-square" />
+  <img src="https://img.shields.io/badge/Raspberry_Pi-ff5252?style=flat-square&logo=raspberrypi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-ff5252?style=flat-square&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/ESP32-ff5252?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/CLOUD-Cloud_%26_Containers-e53935?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/AWS-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/Azure-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/GCP-e53935?style=flat-square&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-e53935?style=flat-square&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pacu-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/ScoutSuite-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/Prowler-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/CloudFox-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/kube--hunter-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/Trivy-e53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/ROADtools-e53935?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/RE-Reverse_Engineering_%26_Exploit_Dev-d50032?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/Ghidra-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/IDA_Pro-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/Binary_Ninja-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/radare2-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/Cutter-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/GDB-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/pwndbg-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/GEF-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/x64dbg-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/WinDbg-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/pwntools-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/ROPgadget-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/Frida-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/angr-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/Z3-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/Volatility-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/YARA-d50032?style=flat-square" />
+  <img src="https://img.shields.io/badge/Detect_It_Easy-d50032?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/MOBILE-Mobile-c62828?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/MobSF-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/Objection-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/jadx-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/apktool-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/Frida-c62828?style=flat-square" />
+  <img src="https://img.shields.io/badge/Android_Studio-c62828?style=flat-square&logo=androidstudio&logoColor=white" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/PURPLE-Emulation_%26_Detection-ff6e40?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/Atomic_Red_Team-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/Caldera-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/VECTR-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/Sigma-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/Sysmon-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/Velociraptor-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/Wazuh-ff6e40?style=flat-square&logo=wazuh&logoColor=white" />
+  <img src="https://img.shields.io/badge/Splunk-ff6e40?style=flat-square&logo=splunk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Elastic-ff6e40?style=flat-square&logo=elastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zeek-ff6e40?style=flat-square" />
+  <img src="https://img.shields.io/badge/Suricata-ff6e40?style=flat-square" />
+</div>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/LAB-Labs_%26_Platforms-b71c1c?style=for-the-badge&labelColor=0d0208" />
+  <br/>
+  <img src="https://img.shields.io/badge/Kali_Linux-b71c1c?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Parrot_OS-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/Docker-b71c1c?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Proxmox-b71c1c?style=flat-square&logo=proxmox&logoColor=white" />
+  <img src="https://img.shields.io/badge/VMware-b71c1c?style=flat-square&logo=vmware&logoColor=white" />
+  <img src="https://img.shields.io/badge/VirtualBox-b71c1c?style=flat-square&logo=virtualbox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vagrant-b71c1c?style=flat-square&logo=vagrant&logoColor=white" />
+  <img src="https://img.shields.io/badge/GOAD-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/HackTheBox-b71c1c?style=flat-square&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/TryHackMe-b71c1c?style=flat-square&logo=tryhackme&logoColor=white" />
+  <img src="https://img.shields.io/badge/Proving_Grounds-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/PortSwigger_Academy-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/VulnHub-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/Juice_Shop-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/DVWA-b71c1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/Tailscale-b71c1c?style=flat-square&logo=tailscale&logoColor=white" />
+  <img src="https://img.shields.io/badge/WireGuard-b71c1c?style=flat-square&logo=wireguard&logoColor=white" />
+</div>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=64&section=header&text=03%20%2F%2F%20Dev%20Stack&fontSize=26&fontColor=ff8a80&fontAlignY=55" width="100%" alt="Dev Stack" />
+
 
 <h3 align="center">⚔️ Languages</h3>
 <div align="center">
@@ -132,34 +401,6 @@ Bug hunting, CTFs, pentest labs and system hardening. Ethical, authorized and al
   <img src="https://img.shields.io/badge/Webhooks-3a0a14?style=flat-square" />
 </div>
 
-<h3 align="center">🕷️ Security</h3>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,kali,wireshark,burpsuite,metasploit,docker,git,github&perline=8&theme=dark" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Nmap-7a0019?style=flat-square" />
-  <img src="https://img.shields.io/badge/Ffuf-7a0019?style=flat-square" />
-  <img src="https://img.shields.io/badge/Gobuster-7a0019?style=flat-square" />
-  <img src="https://img.shields.io/badge/Nuclei-7a0019?style=flat-square" />
-  <img src="https://img.shields.io/badge/SQLmap-7a0019?style=flat-square" />
-  <img src="https://img.shields.io/badge/Hydra-7a0019?style=flat-square" />
-  <img src="https://img.shields.io/badge/Hashcat-7a0019?style=flat-square" />
-  <br/>
-  <img src="https://img.shields.io/badge/Ghidra-b00020?style=flat-square" />
-  <img src="https://img.shields.io/badge/radare2-b00020?style=flat-square" />
-  <img src="https://img.shields.io/badge/GDB-b00020?style=flat-square" />
-  <img src="https://img.shields.io/badge/pwntools-b00020?style=flat-square" />
-  <img src="https://img.shields.io/badge/Frida-b00020?style=flat-square" />
-  <img src="https://img.shields.io/badge/Volatility-b00020?style=flat-square" />
-  <img src="https://img.shields.io/badge/Impacket-b00020?style=flat-square" />
-  <br/>
-  <img src="https://img.shields.io/badge/OWASP_Top_10-ff1744?style=flat-square" />
-  <img src="https://img.shields.io/badge/Threat_Modeling-ff1744?style=flat-square" />
-  <img src="https://img.shields.io/badge/Reverse_Engineering-ff1744?style=flat-square" />
-  <img src="https://img.shields.io/badge/Web_Pentesting-ff1744?style=flat-square" />
-  <img src="https://img.shields.io/badge/Network_Analysis-ff1744?style=flat-square" />
-  <img src="https://img.shields.io/badge/CTF-ff1744?style=flat-square" />
-</div>
-
 <h3 align="center">☁️ DevOps & Cloud</h3>
 <div align="center">
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,aws,gcp,azure,cloudflare,vercel,netlify,heroku,digitalocean,githubactions,gitlab,jenkins,terraform,ansible,grafana,prometheus,ubuntu,debian,arch&perline=11&theme=dark" />
@@ -167,13 +408,12 @@ Bug hunting, CTFs, pentest labs and system hardening. Ethical, authorized and al
 
 <h3 align="center">🧰 Tools</h3>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,vim,neovim,idea,pycharm,androidstudio,postman,figma,notion,obsidian,discord&perline=11&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=vscode,vim,neovim,idea,pycharm,androidstudio,postman,figma,notion,obsidian,discord,linux,kali,git,github&perline=15&theme=dark" />
 </div>
 
 <br/>
 
-<!-- ============ SERVICES ============ -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=60&section=header&text=What%20I%20Can%20Build&fontSize=26&fontColor=ff8a80&fontAlignY=55" width="100%" alt="What I Can Build" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=64&section=header&text=04%20%2F%2F%20What%20I%20Do&fontSize=26&fontColor=ff6e40&fontAlignY=55" width="100%" alt="What I Do" />
 
 <br/>
 
@@ -183,7 +423,15 @@ Bug hunting, CTFs, pentest labs and system hardening. Ethical, authorized and al
 <th align="center">Examples</th>
 </tr>
 <tr>
-<td><b>🩸 Web Apps</b></td>
+<td><b>🩸 Red Team</b></td>
+<td>Adversary emulation, internal and external pentests, Active Directory attack paths, web and API testing, reporting with remediation guidance</td>
+</tr>
+<tr>
+<td><b>🟣 Purple Team</b></td>
+<td>Detection engineering, Sigma and YARA rules, attack simulations mapped to MITRE ATT&amp;CK, lab environments</td>
+</tr>
+<tr>
+<td><b>🕸️ Web Apps</b></td>
 <td>SaaS dashboards, admin panels, landing pages, authentication and payments, public and internal APIs</td>
 </tr>
 <tr>
@@ -194,34 +442,33 @@ Bug hunting, CTFs, pentest labs and system hardening. Ethical, authorized and al
 <td><b>⚡ Automation</b></td>
 <td>Scrapers, schedulers, report generators, integrations between services, internal tooling</td>
 </tr>
-<tr>
-<td><b>🛡️ Security</b></td>
-<td>Code and configuration review, hardening checklists, lab environments, defensive tooling</td>
-</tr>
 </table>
 
 <br/>
 
-<!-- ============ CREED ============ -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=60&section=header&text=The%20Ghost%20Code&fontSize=26&fontColor=ff6e40&fontAlignY=55" width="100%" alt="The Ghost Code" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=64&section=header&text=05%20%2F%2F%20Rules%20of%20Engagement&fontSize=26&fontColor=ff1744&fontAlignY=55" width="100%" alt="Rules of Engagement" />
 
 <br/>
+
+> [!CAUTION]
+> **No scope, no keyboard.** I only test systems I own or have explicit written authorization to test.
 
 <div align="center">
 
 | Principle | Meaning |
 |:--:|:--|
-| 🔑 **Permission first** | I only test systems I own or am explicitly authorized to test |
+| 🔑 **Permission first** | Written authorization and a defined scope before anything else |
 | 📨 **Report, don't exploit** | Found a flaw? Disclose it responsibly and help fix it |
+| 🧹 **Leave no mess** | Document every action and clean up after the engagement |
 | 🔐 **Least privilege** | Secure by default, every time |
+| 🟣 **Purple mindset** | Every finding becomes a detection or a fix |
 | 🧪 **Learn in labs** | CTFs, vulnerable-by-design apps and self-hosted playgrounds |
 
 </div>
 
 <br/>
 
-<!-- ============ STATS ============ -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=60&section=header&text=Stats%20%26%20Power%20Level&fontSize=26&fontColor=ff1744&fontAlignY=55" width="100%" alt="Stats" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=64&section=header&text=06%20%2F%2F%20Stats%20%26%20Power%20Level&fontSize=26&fontColor=ff5252&fontAlignY=55" width="100%" alt="Stats & Power Level" />
 
 <br/>
 
@@ -275,8 +522,18 @@ Bug hunting, CTFs, pentest labs and system hardening. Ethical, authorized and al
 
 <br/>
 
-<!-- ============ CONTACT ============ -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=60&section=header&text=Connect&fontSize=26&fontColor=ff1744&fontAlignY=55" width="100%" alt="Connect" />
+<!-- ============ CERTIFICAÇÕES ============
+  Quando tiver certificações, descomente e edite:
+
+<h3 align="center">🏅 Certifications</h3>
+<div align="center">
+  <img src="https://img.shields.io/badge/CERT-SUA_CERTIFICACAO-ff1744?style=for-the-badge&labelColor=0d0208" />
+  <img src="https://img.shields.io/badge/CERT-OUTRA_CERTIFICACAO-b00020?style=for-the-badge&labelColor=0d0208" />
+</div>
+<br/>
+-->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=64&section=header&text=07%20%2F%2F%20Connect&fontSize=26&fontColor=ff1744&fontAlignY=55" width="100%" alt="Connect" />
 
 <div align="center">
 
