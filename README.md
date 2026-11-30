@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=260&section=header&text=Nullwraith&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Cyber%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20Bots%20%E2%80%A2%20Cybersecurity&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=260&section=header&text=Nullwraith&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Bots%20%E2%80%A2%20Cybersecurity&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Banner" />
 
 <!-- Typing -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF79C6&center=true&vCenter=true&width=700&height=60&lines=Kon'nichiwa%2C+World!+(%E2%97%95%E2%80%BF%E2%97%95%E2%9C%BF);I'm+Nullwraith+%E2%80%94+Cyber+Phantom+%F0%9F%91%BB;Full+Stack+%E2%80%A2+Bots+%E2%80%A2+Cybersecurity+%E2%9C%A7;Cute+on+the+outside%2C+chaotic+in+production+~" alt="Typing SVG" />
