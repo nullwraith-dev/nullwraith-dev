@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=260&section=header&text=Nullwraith&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Bots%20%E2%80%A2%20Cybersecurity&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=280&section=header&text=Nullwraith&fontSize=84&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Bots%20%E2%80%A2%20Cybersecurity&descSize=20&descAlignY=60&animation=twinkling" width="100%" alt="Banner" />
 
 <!-- Typing -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF79C6&center=true&vCenter=true&width=700&height=60&lines=Kon'nichiwa%2C+World!+(%E2%97%95%E2%80%BF%E2%97%95%E2%9C%BF);I'm+Nullwraith+%E2%80%94+Cyber+Phantom+%F0%9F%91%BB;Full+Stack+%E2%80%A2+Bots+%E2%80%A2+Cybersecurity+%E2%9C%A7;Cute+on+the+outside%2C+chaotic+in+production+~" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF79C6&center=true&vCenter=true&width=760&height=60&lines=Kon'nichiwa%2C+World!+(%E2%97%95%E2%80%BF%E2%97%95%E2%9C%BF);I'm+Nullwraith+%E2%80%94+Cyber+Phantom+%F0%9F%91%BB;Full+Stack+%E2%80%A2+Bots+%E2%80%A2+Cybersecurity+%E2%9C%A7;Cute+on+the+outside%2C+chaotic+in+production+~" alt="Typing SVG" />
 
 <br/>
 
@@ -21,8 +21,27 @@
 
 <br/>
 
+<!-- ============ TERMINAL ============ -->
+<div align="center">
+
+```console
+┌──(nullwraith㉿phantom)-[~]
+└─$ whoami
+  Nullwraith 👻 — full stack dev, bot builder, security enthusiast
+
+┌──(nullwraith㉿phantom)-[~]
+└─$ cat status.txt
+  [✓] shipping web apps          [✓] automating the boring stuff
+  [✓] breaking things (safely)   [✓] reporting responsibly
+  [~] caffeine level: critical   [~] sleep: not found (404)
+```
+
+</div>
+
+---
+
 <!-- ============ ABOUT ============ -->
-<h2 align="center">✧ ･ﾟ: *✧･ﾟ:* About Me *:･ﾟ✧*:･ﾟ✧ </h2>
+<h2 align="center">✧ ･ﾟ: *✧･ﾟ:* About Me *:･ﾟ✧*:･ﾟ✧</h2>
 
 <div align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" />
@@ -33,14 +52,15 @@
 ```ts
 const nullwraith = {
   alias:     "Nullwraith 👻",
-  role:      ["Full Stack Developer", "Bot Builder", "Security Enthusiast"],
+  roles:     ["Full Stack Developer", "Bot Builder", "Security Enthusiast"],
   mood:      "cute on the outside, chaotic in production~ (｡•̀ᴗ-)✧",
   building:  ["web apps", "Discord/Telegram bots", "security tools"],
   hobbies:   ["breaking things safely", "bug hunting", "hardening systems"],
   learning:  ["Rust", "Go", "binary exploitation", "malware analysis"],
+  ethics:    "authorized targets only, responsible disclosure always",
   motto:     "ganbatte! ٩(◕‿◕｡)۶",
   funFact:   "I speak more programming languages than human ones, nya~ ฅ^•ﻌ•^ฅ",
-};
+} as const;
 ```
 
 <br/>
@@ -50,23 +70,25 @@ const nullwraith = {
 <td width="33%" valign="top">
 
 ### 💻 Full Stack
-Web apps from database to pixel: APIs, dashboards, auth systems and clean UIs.
+From database to pixel: REST/GraphQL APIs, dashboards, auth systems, real-time features and clean, fast UIs.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🤖 Bots & Automation
-Discord & Telegram bots, scrapers, workflows and anything that saves human time.
+Discord & Telegram bots, scrapers, workflows, webhooks and anything that gives humans their time back.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🛡️ Cybersecurity
-Bug hunting, CTFs, pentesting labs, and hardening systems — **ethically**.
+Bug hunting, CTFs, pentest labs and system hardening — **ethically**, always with permission.
 
 </td>
 </tr>
 </table>
+
+> 🔒 **Note:** most of my work lives in private repositories, so this profile only shows the tip of the iceberg. The stats below include private contributions.
 
 ---
 
@@ -95,7 +117,51 @@ Bug hunting, CTFs, pentesting labs, and hardening systems — **ethically**.
 
 <h3 align="center">🛠️ Tools</h3>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,vim,neovim,postman,figma,discord,bots&perline=7" />
+  <img src="https://skillicons.dev/icons?i=vscode,vim,neovim,postman,figma,discord&perline=6" />
+</div>
+
+---
+
+<!-- ============ WHAT I OFFER ============ -->
+<h2 align="center">⚔️ What I Can Build For You</h2>
+
+<table align="center">
+<tr>
+<th align="center">Category</th>
+<th align="center">Examples</th>
+</tr>
+<tr>
+<td>🌐 <b>Web Apps</b></td>
+<td>SaaS dashboards, admin panels, landing pages, auth &amp; payments, APIs</td>
+</tr>
+<tr>
+<td>🤖 <b>Bots</b></td>
+<td>Moderation, tickets, music, economy, notifications, Telegram storefronts</td>
+</tr>
+<tr>
+<td>⚙️ <b>Automation</b></td>
+<td>Scrapers, schedulers, report generators, integrations between services</td>
+</tr>
+<tr>
+<td>🛡️ <b>Security</b></td>
+<td>Code &amp; config review, hardening checklists, lab environments, tooling</td>
+</tr>
+</table>
+
+---
+
+<!-- ============ SECURITY CREED ============ -->
+<h2 align="center">🕯️ The Ghost Code</h2>
+
+<div align="center">
+
+| 👻 Principle | Meaning |
+|:--:|:--|
+| **Permission first** | I only test systems I own or am explicitly authorized to test |
+| **Report, don't exploit** | Found a flaw? Disclose it responsibly and help fix it |
+| **Least privilege** | Secure by default, every time |
+| **Learn in public (labs)** | CTFs, HTB-style labs and self-hosted playgrounds |
+
 </div>
 
 ---
@@ -105,12 +171,12 @@ Bug hunting, CTFs, pentesting labs, and hardening systems — **ethically**.
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nullwraith-dev&show_icons=true&theme=tokyo-night&hide_border=true&title_color=ff79c6&icon_color=bd93f9&text_color=c0caf5&bg_color=1a1b26&count_private=true&include_all_commits=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nullwraith-dev&layout=compact&theme=tokyo-night&hide_border=true&title_color=ff79c6&text_color=c0caf5&bg_color=1a1b26&langs_count=8" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nullwraith-dev&show_icons=true&theme=tokyo-night&hide_border=true&title_color=ff79c6&icon_color=bd93f9&text_color=c0caf5&bg_color=1a1b26&count_private=true&include_all_commits=true&rank_icon=github" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nullwraith-dev&layout=compact&theme=tokyo-night&hide_border=true&title_color=ff79c6&text_color=c0caf5&bg_color=1a1b26&langs_count=8&count_private=true" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nullwraith-dev&theme=tokyo-night&hide_border=true&ring=ff79c6&fire=ff79c6&currStreakLabel=bd93f9&background=1a1b26&sideLabels=8be9fd&currStreakNum=c0caf5&sideNums=c0caf5&dates=565f89" />
+<img src="https://streak-stats.demolab.com?user=nullwraith-dev&theme=tokyo-night&hide_border=true&ring=ff79c6&fire=ff79c6&currStreakLabel=bd93f9&background=1a1b26&sideLabels=8be9fd&currStreakNum=c0caf5&sideNums=c0caf5&dates=565f89" />
 
 <br/>
 
@@ -122,42 +188,14 @@ Bug hunting, CTFs, pentesting labs, and hardening systems — **ethically**.
 
 </div>
 
----
-
-<!-- ============ FEATURED ============ -->
-<h2 align="center">🌸 Featured Projects ✧｡٩(ˊᗜˋ*)و✧*｡</h2>
-
-<div align="center">
-
-<!-- Troque "repo-name" pelos nomes reais dos seus repositórios -->
-<a href="https://github.com/nullwraith-dev/repo-name-1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nullwraith-dev&repo=repo-name-1&theme=tokyo-night&hide_border=true&title_color=ff79c6&icon_color=bd93f9&text_color=c0caf5&bg_color=1a1b26" />
-</a>
-<a href="https://github.com/nullwraith-dev/repo-name-2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nullwraith-dev&repo=repo-name-2&theme=tokyo-night&hide_border=true&title_color=ff79c6&icon_color=bd93f9&text_color=c0caf5&bg_color=1a1b26" />
-</a>
-<br/>
-<a href="https://github.com/nullwraith-dev/repo-name-3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nullwraith-dev&repo=repo-name-3&theme=tokyo-night&hide_border=true&title_color=ff79c6&icon_color=bd93f9&text_color=c0caf5&bg_color=1a1b26" />
-</a>
-<a href="https://github.com/nullwraith-dev/repo-name-4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nullwraith-dev&repo=repo-name-4&theme=tokyo-night&hide_border=true&title_color=ff79c6&icon_color=bd93f9&text_color=c0caf5&bg_color=1a1b26" />
-</a>
-
-</div>
+<!--
+  DICA: para que as contribuições privadas apareçam no gráfico e nos stats,
+  ative em GitHub > perfil > "Contribution settings" > "Private contributions".
+-->
 
 ---
 
-<!-- ============ ROADMAP ============ -->
-<h2 align="center">🎯 Current Quests (ง •̀_•́)ง</h2>
-
-| Quest | Progress |
-|:------|:---------|
-| 🦀 Mastering **Rust** for secure systems | ![](https://progress-bar.dev/55/?title=Rust&color=bd93f9) |
-| 🕵️ Web & network **pentesting** labs | ![](https://progress-bar.dev/70/?title=Pentest&color=ff79c6) |
-| 🤖 Scalable **bot frameworks** | ![](https://progress-bar.dev/80/?title=Bots&color=8be9fd) |
-| ⚛️ Advanced **Next.js** architecture | ![](https://progress-bar.dev/65/?title=Next.js&color=50fa7b) |
-
+<!-- ============ SECRETS ============ -->
 <details>
 <summary><b>✨ Click to reveal secret stuff ✨</b></summary>
 <br/>
@@ -166,12 +204,13 @@ Bug hunting, CTFs, pentesting labs, and hardening systems — **ethically**.
 - 🌙 Most of my best commits happen after midnight
 - 🐛 I don't write bugs, I write *surprise features*
 - 🔒 Ethical hacking only — **break it safely, report it responsibly**
+- 🍜 Fuel of choice: instant ramen and questionable amounts of coffee
 
 </details>
 
 ---
 
-<!-- ============ SPOTIFY / QUOTE ============ -->
+<!-- ============ QUOTE ============ -->
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&italic=true&size=16&pause=1500&color=8BE9FD&center=true&vCenter=true&width=700&lines=%22May+your+code+compile+on+the+first+try;and+your+exploits+never+crash~%22+(%E2%89%A7%E2%97%A1%E2%89%A6)+%E2%99%A1" />
@@ -188,7 +227,7 @@ Bug hunting, CTFs, pentesting labs, and hardening systems — **ethically**.
 <a href="https://github.com/nullwraith-dev">
   <img src="https://img.shields.io/badge/GitHub-nullwraith--dev-1a1b26?style=for-the-badge&logo=github&logoColor=ff79c6" />
 </a>
-<!-- Descomente e edite os links abaixo para adicionar Discord, X/Twitter, Instagram, etc. -->
+<!-- Descomente e edite os links abaixo para adicionar seus contatos -->
 <!--
 <a href="https://discord.com/users/SEU_ID">
   <img src="https://img.shields.io/badge/Discord-nullwraith-1a1b26?style=for-the-badge&logo=discord&logoColor=bd93f9" />
@@ -198,6 +237,12 @@ Bug hunting, CTFs, pentesting labs, and hardening systems — **ethically**.
 </a>
 <a href="https://t.me/SEU_USER">
   <img src="https://img.shields.io/badge/Telegram-nullwraith-1a1b26?style=for-the-badge&logo=telegram&logoColor=ff79c6" />
+</a>
+<a href="mailto:seu@email.com">
+  <img src="https://img.shields.io/badge/Email-contact-1a1b26?style=for-the-badge&logo=gmail&logoColor=50fa7b" />
+</a>
+<a href="https://tryhackme.com/p/SEU_USER">
+  <img src="https://img.shields.io/badge/TryHackMe-nullwraith-1a1b26?style=for-the-badge&logo=tryhackme&logoColor=f1fa8c" />
 </a>
 -->
 
@@ -212,4 +257,4 @@ Bug hunting, CTFs, pentesting labs, and hardening systems — **ethically**.
 </div>
 
 <!-- Footer wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="Footer" />
