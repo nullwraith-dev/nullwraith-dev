@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0208,40:7a0019,100:ff1744&height=320&section=header&text=Nullwraith&fontSize=90&fontColor=ffffff&fontAlignY=36&desc=Red%20Team%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20Bots&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0208,40:7a0019,100:ff1744&height=320&section=header&text=Nullwraith&fontSize=90&fontColor=ffffff&fontAlignY=36&desc=Red%20Team%20%E2%80%A2%20Full%20Stack&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF1744&center=true&vCenter=true&width=760&height=60&lines=Kon'nichiwa%2C+World!+(%E2%97%95%E2%80%BF%E2%97%95);Red+Team+Operator+%E2%80%94+Adversary+Emulation;Full+Stack+%E2%80%A2+Bots+%E2%80%A2+Cybersecurity;chaotic+in+production" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF1744&center=true&vCenter=true&width=760&height=60&lines=Kon'nichiwa%2C+World!+(%E2%97%95%E2%80%BF%E2%97%95);Red+Team+Operator+%E2%80%94+Adversary+Emulation;Full+Stack+%E2%80%A2+Cybersecurity;chaotic+in+production" alt="Typing SVG" />
 
 <br/>
 
@@ -27,7 +27,7 @@
 ```console
 ┌──(nullwraith㉿larper)-[~]
 └─$ whoami
-  Nullwraith — red team operator, full stack dev, bot builder
+  Nullwraith — red team operator, full stack dev
 
 ┌──(nullwraith㉿larper)-[~]
 └─$ cat scope.txt
@@ -47,9 +47,9 @@
 ```ts
 const nullwraith = {
   alias:     "Nullwraith",
-  roles:     ["Red Team Operator", "Full Stack Developer", "Bot Builder"],
+  roles:     ["Red Team Operator", "Full Stack Developer"],
   focus:     ["adversary emulation", "Active Directory", "web & API", "exploit dev"],
-  building:  ["web apps", "Discord/Telegram bots", "offensive & defensive tooling"],
+  building:  ["web apps", "offensive & defensive tooling"],
   hobbies:   ["CTFs", "bug hunting", "lab building", "purple teaming"],
   learning:  ["Rust", "Go", "binary exploitation", "malware analysis"],
   ethics:    "authorized targets only, responsible disclosure always",
@@ -62,22 +62,16 @@ const nullwraith = {
 
 <table align="center">
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 ### Red Team
 Adversary emulation, Active Directory attack paths, web and infrastructure pentests, clear reports and purple team handoffs. Always inside scope.
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 ### Full Stack
 From database to pixel: REST and GraphQL APIs, dashboards, auth systems, real-time features and clean, fast interfaces.
-
-</td>
-<td width="33%" valign="top">
-
-### Bots & Automation
-Discord and Telegram bots, scrapers, schedulers, webhooks and anything that gives humans their time back.
 
 </td>
 </tr>
@@ -127,25 +121,6 @@ flowchart LR
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mariadb,mongodb,redis,sqlite,supabase,firebase,prisma,elasticsearch&perline=10&theme=dark" />
 </div>
 
-<h3 align="center">Bots & Automation</h3>
-<div align="center">
-  <img src="https://img.shields.io/badge/discord.py-1a0b0f?style=flat-square&logo=discord&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/discord.js-1a0b0f?style=flat-square&logo=discord&logoColor=ff1744" />
-  <img src="https://img.shields.io/badge/Telegraf-1a0b0f?style=flat-square&logo=telegram&logoColor=ff5252" />
-  <img src="https://img.shields.io/badge/aiogram-1a0b0f?style=flat-square&logo=telegram&logoColor=ff5252" />
-  <img src="https://img.shields.io/badge/grammY-1a0b0f?style=flat-square&logo=telegram&logoColor=ff5252" />
-  <img src="https://img.shields.io/badge/python--telegram--bot-1a0b0f?style=flat-square&logo=telegram&logoColor=ff5252" />
-  <br/>
-  <img src="https://img.shields.io/badge/Playwright-1a0b0f?style=flat-square&logo=playwright&logoColor=ff8a80" />
-  <img src="https://img.shields.io/badge/Puppeteer-1a0b0f?style=flat-square&logo=puppeteer&logoColor=ff8a80" />
-  <img src="https://img.shields.io/badge/Selenium-1a0b0f?style=flat-square&logo=selenium&logoColor=ff8a80" />
-  <img src="https://img.shields.io/badge/Scrapy-1a0b0f?style=flat-square&logo=scrapy&logoColor=ff8a80" />
-  <img src="https://img.shields.io/badge/BeautifulSoup-3a0a14?style=flat-square" />
-  <img src="https://img.shields.io/badge/Celery-1a0b0f?style=flat-square&logo=celery&logoColor=ff6e40" />
-  <img src="https://img.shields.io/badge/n8n-1a0b0f?style=flat-square&logo=n8n&logoColor=ff6e40" />
-  <img src="https://img.shields.io/badge/Webhooks-3a0a14?style=flat-square" />
-</div>
-
 <h3 align="center">DevOps & Cloud</h3>
 <div align="center">
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,aws,gcp,azure,cloudflare,vercel,netlify,heroku,digitalocean,githubactions,gitlab,jenkins,terraform,ansible,grafana,prometheus,ubuntu,debian,arch&perline=11&theme=dark" />
@@ -153,7 +128,7 @@ flowchart LR
 
 <h3 align="center">Tools</h3>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,vim,neovim,idea,pycharm,androidstudio,postman,figma,notion,obsidian,discord,linux,kali,git,github&perline=15&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=vscode,vim,neovim,idea,pycharm,androidstudio,postman,figma,notion,obsidian,linux,kali,git,github&perline=15&theme=dark" />
 </div>
 
 <br/>
@@ -178,14 +153,6 @@ flowchart LR
 <tr>
 <td><b>Web Apps</b></td>
 <td>SaaS dashboards, admin panels, landing pages, authentication and payments, public and internal APIs</td>
-</tr>
-<tr>
-<td><b>Bots</b></td>
-<td>Moderation, tickets, music, economy, notifications, verification, Telegram storefronts</td>
-</tr>
-<tr>
-<td><b>Automation</b></td>
-<td>Scrapers, schedulers, report generators, integrations between services, internal tooling</td>
 </tr>
 </table>
 
