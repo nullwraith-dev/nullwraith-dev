@@ -118,7 +118,9 @@ flowchart LR
 
 <h3 align="center">Databases & Data</h3>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mariadb,mongodb,redis,sqlite,supabase,firebase,prisma,elasticsearch&perline=10&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,supabase,firebase,prisma,elasticsearch&perline=9&theme=dark" />
+  <br/>
+  <img src="https://img.shields.io/badge/MariaDB-b00020?style=for-the-badge&logo=mariadb&logoColor=white" />
 </div>
 
 <h3 align="center">DevOps & Cloud</h3>
@@ -180,7 +182,7 @@ flowchart LR
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=64&section=header&text=05%20%2F%2F%20Stats%20%26%20Power%20Level&fontSize=26&fontColor=ff5252&fontAlignY=55" width="100%" alt="Stats & Power Level" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0208,50:2a0610,100:0d0208&height=64&section=header&text=05%20%2F%2F%20Stats%20and%20Power%20Level&fontSize=26&fontColor=ff5252&fontAlignY=55" width="100%" alt="Stats and Power Level" />
 
 <br/>
 
@@ -195,11 +197,9 @@ flowchart LR
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=nullwraith-dev&theme=alduin&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" />
-
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nullwraith-dev&bg_color=0d0208&color=ff5252&line=ff1744&point=ffffff&area=true&area_color=b00020&hide_border=true&title_color=ff1744" />
+<img width="100%" src="https://ghchart.rshah.org/ff1744/nullwraith-dev" alt="Contribution graph" />
 
 </div>
 
