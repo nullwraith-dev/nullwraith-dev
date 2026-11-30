@@ -1,12 +1,11 @@
 <div align="center">
 
-<!-- Header animado / kawaii -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=FF79C6&center=true&vCenter=true&width=650&lines=Kon'nichiwa%2C+World!+(%E2%97%95%E2%80%BF%E2%97%95%E2%9C%BF);I'm+Nullwraith+~+Kawaii+Cyber+Phantom+%F0%9F%91%BB;Full+Stack+%E2%80%A2+Bots+%E2%80%A2+Cybersecurity+%E2%9C%A7" alt="Typing SVG" />
+<!-- Header animado -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=FF79C6&center=true&vCenter=true&width=650&lines=Kon'nichiwa%2C+World!+(%E2%97%95%E2%80%BF%E2%97%95%E2%9C%BF);I'm+Nullwraith+Cyber+Phantom+%F0%9F%91%BB;Full+Stack+%E2%80%A2+Bots+%E2%80%A2+Cybersecurity+%E2%9C%A7" alt="Typing SVG" />
 
 <br/>
 
 <!-- Badges -->
-<img src="https://img.shields.io/badge/Vibe-Full_Kawaii_✧-ff79c6?style=for-the-badge&labelColor=1a1b26" />
 <img src="https://img.shields.io/badge/Focus-Full_Stack_&_Bots-bd93f9?style=for-the-badge&labelColor=1a1b26" />
 <img src="https://img.shields.io/badge/Mode-Cybersecurity_Gremlin-8be9fd?style=for-the-badge&labelColor=1a1b26" />
 <img src="https://komarev.com/ghpvc/?username=nullwraith-dev&label=Profile+Views&color=ff79c6&style=for-the-badge" alt="Profile Views" />
@@ -15,7 +14,7 @@
 
 ---
 
-### 🌸 About Me `(｡•̀ᴗ-)✧`
+### About Me `(｡•̀ᴗ-)✧`
 
 - 👾 **Alias:** **Nullwraith** — *cute on the outside, chaotic in production~*
 - 💻 **What I build:** Full Stack web apps, automation & Discord/Telegram bots, and security tools
